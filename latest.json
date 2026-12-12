@@ -1,0 +1,19 @@
+{
+  "release": {
+    "format": 1,
+    "version": "0.3.2",
+    "files": {
+      "darwin": {
+        "size": 132046959,
+        "sha256": "eeeb4b21b50b9f9cea351ba8e9ecf23c525528febf8aa263aff3986a7f1903e0",
+        "encryptedSha256": "42268bd53d584e995154a90ef5742a25d73b7f95bf009e6447fe839500e3d696"
+      },
+      "win32": {
+        "size": 115390007,
+        "sha256": "8d42f14906589e9674c472bb0732213c69da62cf6c0dc9aa0ef5b86f131940a3",
+        "encryptedSha256": "fe4b51963a2d42e81fc19b45e7db46234bb6f102361b343662d75b4cd161b6ef"
+      }
+    }
+  },
+  "signature": "fSApdIiDbzwep+Dsu2HMi+SS+/yfRmMrfelJmwlKTrUVX2y6c6KM0Etcc1B26pPku9IB1yebdCp3FSmSErrGCg=="
+}
